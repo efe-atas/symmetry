@@ -1,0 +1,5 @@
+,mse,mse,mse,mae,mae,mae,psnr,psnr,psnr,ssim,ssim,ssim
+,mean,std,median,mean,std,median,mean,std,median,mean,std,median
+model,,,,,,,,,,,,
+conVauto32k,0.0174,0.0177,0.0115,0.084,0.0445,0.0761,19.7571,4.7893,19.4034,0.6216,0.1632,0.6134
+conVauto8k,0.0239,0.0226,0.0165,0.1022,0.0513,0.0936,18.1019,4.4135,17.8194,0.531,0.1715,0.5143

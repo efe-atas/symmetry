@@ -1,0 +1,5 @@
+Epoch sayısı: 25
+Son epoch eğitim kaybı: 0.056490
+Son epoch doğrulama kaybı: 0.225815
+En düşük eğitim kaybı: 0.056490
+En düşük doğrulama kaybı: 0.225815

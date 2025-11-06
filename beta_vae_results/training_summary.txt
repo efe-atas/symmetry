@@ -1,0 +1,6 @@
+Beta-VAE Symmetry Veri Seti Eğitimi
+========================================
+Model dosyası: outputs\symmetry_beta_vae\beta_vae_symmetry.pth
+Epoch sayısı: 10
+Son eğitim metriği: 181.1523
+Son test metriği: 664.6639

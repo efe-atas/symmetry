@@ -1,0 +1,72 @@
+Eğitim örnek sayısı : 85,000
+Test örnek sayısı   : 355
+Sınıf sayısı        : 17 -> ['cm', 'cmm', 'p1', 'p2', 'p3'] ...
+Eğitim batch sayısı : 1329
+Test batch sayısı   : 6
+
+
+
+BetaVAE_H(
+  (encoder): Sequential(
+    (0): Conv2d(3, 32, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+    (1): ReLU(inplace=True)
+    (2): Conv2d(32, 32, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+    (3): ReLU(inplace=True)
+    (4): Conv2d(32, 64, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+    (5): ReLU(inplace=True)
+    (6): Conv2d(64, 64, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+    (7): ReLU(inplace=True)
+    (8): Conv2d(64, 256, kernel_size=(4, 4), stride=(1, 1))
+    (9): ReLU(inplace=True)
+    (10): View()
+    (11): Linear(in_features=256, out_features=20, bias=True)
+  )
+  (decoder): Sequential(
+    (0): Linear(in_features=10, out_features=256, bias=True)
+    (1): View()
+    (2): ReLU(inplace=True)
+    (3): ConvTranspose2d(256, 64, kernel_size=(4, 4), stride=(1, 1))
+    (4): ReLU(inplace=True)
+    (5): ConvTranspose2d(64, 64, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+    (6): ReLU(inplace=True)
+    (7): ConvTranspose2d(64, 32, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+    (8): ReLU(inplace=True)
+    (9): ConvTranspose2d(32, 32, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+    (10): ReLU(inplace=True)
+    (11): ConvTranspose2d(32, 3, kernel_size=(4, 4), stride=(2, 2), padding=(1, 1))
+  )
+)
+Eğitilebilir parametre sayısı: 765,335
+
+
+
+Epoch 1/10
+  Eğitim  -> loss: 359.0702, recon: 341.2368, kld: 4.4584
+  Test    -> loss: 751.2710, recon: 729.8116, kld: 5.3648
+Epoch 2/10
+  Eğitim  -> loss: 218.7522, recon: 197.8457, kld: 5.2266
+  Test    -> loss: 712.6780, recon: 689.0378, kld: 5.9101
+Epoch 3/10
+  Eğitim  -> loss: 197.4280, recon: 177.8978, kld: 4.8826
+  Test    -> loss: 697.8316, recon: 675.7574, kld: 5.5185
+Epoch 4/10
+  Eğitim  -> loss: 190.5209, recon: 169.8176, kld: 5.1758
+  Test    -> loss: 687.9253, recon: 662.4367, kld: 6.3722
+Epoch 5/10
+  Eğitim  -> loss: 186.4173, recon: 165.0264, kld: 5.3477
+  Test    -> loss: 681.6058, recon: 656.5509, kld: 6.2637
+Epoch 6/10
+  Eğitim  -> loss: 185.1748, recon: 163.8695, kld: 5.3263
+  Test    -> loss: 681.8027, recon: 656.8508, kld: 6.2380
+Epoch 7/10
+  Eğitim  -> loss: 184.0910, recon: 162.7682, kld: 5.3307
+  Test    -> loss: 669.8816, recon: 645.3651, kld: 6.1291
+Epoch 8/10
+  Eğitim  -> loss: 182.8074, recon: 161.4722, kld: 5.3338
+  Test    -> loss: 667.8277, recon: 643.5624, kld: 6.0663
+Epoch 9/10
+  Eğitim  -> loss: 181.6861, recon: 160.3727, kld: 5.3283
+  Test    -> loss: 664.8586, recon: 640.9360, kld: 5.9806
+Epoch 10/10
+  Eğitim  -> loss: 181.1523, recon: 159.8761, kld: 5.3190
+  Test    -> loss: 664.6639, recon: 640.9778, kld: 5.9215
